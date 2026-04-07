@@ -1,0 +1,5 @@
+{
+  "name": "Excel/CSV Column Merger",
+  "description": "Extracts specific columns from one Excel/CSV file and inserts them into another without overwriting existing data.",
+  "requestFramePermissions": []
+}
